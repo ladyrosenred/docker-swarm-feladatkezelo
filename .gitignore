@@ -1,0 +1,23 @@
+# Titkok és helyi beállítások
+.env
+*.pem
+*.key
+id_*
+swarm_projekt*
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Rendszer
+.DS_Store
+Thumbs.db
+
+# Átnézés előtt nem publikus
+docs/dokumentacio.md
+docs/dokumentacio.pdf
+
+# Belső munkadokumentumok és átnézésre váró szöveg – nem publikus
+docs/superpowers/
+docs/
+scripts/build-pdf.sh

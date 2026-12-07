@@ -1,0 +1,11 @@
+# A nyilvános belépési pont. Valódi domain esetén (SITE_ADDRESS=<fqdn>) a Caddy
+# automatikusan Let's Encrypt tanúsítványt szerez, és a HTTP-t HTTPS-re irányítja.
+{$SITE_ADDRESS} {
+	encode gzip
+	reverse_proxy web:80
+}
+
+# Minden más host (pl. 127.0.0.1 a manageren futó tesztekhez) sima HTTP-n.
+http:// {
+	reverse_proxy web:80
+}
