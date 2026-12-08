@@ -77,7 +77,7 @@ flowchart LR
 | VM-ek | 3 × `Standard_B1s` (1 vCPU, 1 GB RAM), Ubuntu 24.04, Docker Engine 29 |
 | Swarm | `swarm-manager` (10.10.1.4, Leader), `swarm-worker1` (10.10.1.5), `swarm-worker2` (10.10.1.6) |
 | Nyilvános IP | csak a managernek (statikus, Azure DNS-név) |
-| Tűzfal (NSG) | 80 és 443 bárhonnan; 22 (SSH) csak egyetlen IP-címről; a Swarm-portok csak a VNet-en belül |
+| Tűzfal (NSG) | 80 és 443 bárhonnan; 22 (SSH) csak kulccsal – a bemutató idejére bárhonnan elérhető, egyébként egyetlen IP-címre korlátozva; a Swarm-portok csak a VNet-en belül |
 
 ## Repó szerkezete
 
@@ -193,7 +193,7 @@ Eredmények röviden:
 - Az adatbázis jelszava **Docker secret**, véletlenszerűen generált, senki nem ismeri, és a repóba nem kerül.
 - A Docker Hub-token csak a GitHub titkai között van, a naplókban rejtve.
 - A repóban nincs jelszó, token, SSH-kulcs vagy `.env` fájl (`.gitignore`).
-- Kívülről csak a 80-as és a 443-as port érhető el (a `proxy`); SSH csak egyetlen IP-címről, kulccsal (jelszavas belépés tiltva).
+- Kívülről csak a 80-as és a 443-as port érhető el (a `proxy`), valamint az SSH csak kulccsal (jelszavas belépés tiltva); az SSH a bemutató idejére bárhonnan elérhető, egyébként egyetlen IP-címre korlátozva.
 - A workereknek nincs nyilvános IP-jük; a manageren keresztül érhetők el.
 - Az `api` konténer nem rootként fut.
 - A Swarm-csatlakozási tokent a fürt létrehozása után lecseréltük.

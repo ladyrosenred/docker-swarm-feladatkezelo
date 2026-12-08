@@ -23,7 +23,9 @@ az network nsg rule create -g "$RG" --nsg-name nsg-swarm -n Allow-SSH-MyIP --pri
 az network nsg rule create -g "$RG" --nsg-name nsg-swarm -n Allow-HTTP --priority 110 \
   --direction Inbound --access Allow --protocol Tcp \
   --source-address-prefixes Internet --destination-port-ranges 80 -o none
-az network nsg rule create -g "$RG" --nsg-name nsg-swarm -n Allow-HTTPS --priority 120 \n  --direction Inbound --access Allow --protocol Tcp \n  --source-address-prefixes Internet --destination-port-ranges 443 -o none
+az network nsg rule create -g "$RG" --nsg-name nsg-swarm -n Allow-HTTPS --priority 120 \
+  --direction Inbound --access Allow --protocol Tcp \
+  --source-address-prefixes Internet --destination-port-ranges 443 -o none
 
 az network vnet create -g "$RG" -n vnet-swarm --address-prefix 10.10.0.0/16 \
   --subnet-name snet-swarm --subnet-prefix 10.10.1.0/24 -o none
