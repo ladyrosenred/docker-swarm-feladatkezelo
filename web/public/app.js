@@ -1,3 +1,6 @@
+// [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+// specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
+
 const STATUSES = ['todo', 'doing', 'done'];
 
 const formEl = document.getElementById('new-task');

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+# specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
 set -euo pipefail
 echo "# T2 – Skálázás ($(date -Is))"
 echo "## Előtte"; docker service ls --filter name=projekt_api

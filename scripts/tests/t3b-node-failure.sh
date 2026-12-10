@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+# specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
 # Node-szintű hibatűrés: swarm-worker1 leállítása, majd visszaindítása.
 set -euo pipefail
 export PATH="$PATH:/c/Program Files/Microsoft SDKs/Azure/CLI2/wbin"

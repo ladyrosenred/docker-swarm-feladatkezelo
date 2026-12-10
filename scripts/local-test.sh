@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+# specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
 # A laptopon (Docker Desktop), Git Bashből, a repó gyökeréből futtatandó.
 # Helyben buildel, egynode-os Swarmon telepíti a stacket, és végigpróbálja az API-t.
 set -euo pipefail

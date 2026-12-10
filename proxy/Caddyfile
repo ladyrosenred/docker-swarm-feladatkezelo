@@ -1,3 +1,6 @@
+# [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+# specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
+
 # A nyilvános belépési pont. Valódi domain esetén (SITE_ADDRESS=<fqdn>) a Caddy
 # automatikusan Let's Encrypt tanúsítványt szerez, és a HTTP-t HTTPS-re irányítja.
 {$SITE_ADDRESS} {

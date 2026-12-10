@@ -1,3 +1,6 @@
+# [AI1] Anthropic, Claude Code, Claude Opus 5.5 – a fájl generálása saját
+# specifikáció alapján, saját ellenőrzéssel és teszteléssel, 2026.12.07–08.
+
 # 1. lépcső: csak a futáshoz szükséges függőségek
 FROM node:22.12-alpine AS deps
 WORKDIR /app
